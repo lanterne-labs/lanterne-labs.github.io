@@ -3,13 +3,19 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="theme-color" content="#0a0a0f" />
+		<meta name="theme-color" content="#100c12" />
+		<!-- Files, not an inlined image: the link previews (Slack, Discord,
+		     iMessage) and the crawlers fetch the icon by its address.
+		     scripts/icons.mjs draws them from the mark. -->
+		<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 		
-		<link rel="modulepreload" href="/_app/immutable/entry/start.-2tiC2R5.js">
-		<link rel="modulepreload" href="/_app/immutable/chunks/3l758KJa.js">
+		<link rel="modulepreload" href="/_app/immutable/entry/start.Bj2YR8Kw.js">
+		<link rel="modulepreload" href="/_app/immutable/chunks/8cMxjRhf.js">
 		<link rel="modulepreload" href="/_app/immutable/chunks/ihNakM50.js">
 		<link rel="modulepreload" href="/_app/immutable/chunks/BUApaBEI.js">
-		<link rel="modulepreload" href="/_app/immutable/entry/app.6LxWTw2b.js">
+		<link rel="modulepreload" href="/_app/immutable/entry/app.CkdQlRz9.js">
 		<link rel="modulepreload" href="/_app/immutable/chunks/PPVm8Dsz.js">
 		<link rel="modulepreload" href="/_app/immutable/chunks/MQ7MQ0do.js">
 		<link rel="modulepreload" href="/_app/immutable/chunks/DoXReTH4.js">
@@ -21,15 +27,15 @@
 		<div style="display: contents">
 			<script>
 				{
-					__sveltekit_y8zfit = {
+					__sveltekit_melmpe = {
 						base: ""
 					};
 
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("/_app/immutable/entry/start.-2tiC2R5.js"),
-						import("/_app/immutable/entry/app.6LxWTw2b.js")
+						import("/_app/immutable/entry/start.Bj2YR8Kw.js"),
+						import("/_app/immutable/entry/app.CkdQlRz9.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element);
 					});
